@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Lumivera — we'd love to hear from you! Contact us with questions about our skincare products, routines, or collaborations.">
+  <title>Contact Us — Lumivera</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">LUMIVERA</a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="quiz.html">Skin Quiz</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="testimonials.html">Reviews</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="quiz.html" class="btn btn-primary btn-sm nav-cta">Find My Routine</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </nav>
+  </header>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="floating-shape shape-1" style="opacity:0.15"></div>
+    <div class="floating-shape shape-2" style="opacity:0.12"></div>
+    <div class="container">
+      <span class="text-uppercase" style="color: var(--lavender); display:block; margin-bottom: 0.5rem;">Say Hi</span>
+      <h1>Contact Us</h1>
+      <p>Have a question, idea, or just want to chat about skincare? We're all ears.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="brand-story-grid" style="gap: var(--space-2xl);">
+
+        <!-- Contact Form -->
+        <div class="animate-on-scroll">
+          <h2 style="margin-bottom: var(--space-xs);">Send Us a Message</h2>
+          <p style="margin-bottom: var(--space-lg); color: var(--gray-500);">We'll get back to you within 24 hours. Promise! 💜</p>
+
+          <form class="contact-form" id="contactForm" onsubmit="handleContactSubmit(event)">
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" placeholder="e.g. Maya Chen" required>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <select id="contactSubject">
+                <option value="">Choose a topic...</option>
+                <option value="product">Product Question</option>
+                <option value="routine">Routine Help</option>
+                <option value="order">Order Support</option>
+                <option value="collab">Collaboration</option>
+                <option value="other">Something Else</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Your Message</label>
+              <textarea id="contactMessage" placeholder="Tell us what's on your mind..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message ✨</button>
+          </form>
+
+          <div id="contactSuccess" style="display:none; text-align:center; padding: var(--space-xl);">
+            <span style="font-size: 3rem;">💌</span>
+            <h3 style="margin-top: var(--space-sm);">Message Sent!</h3>
+            <p style="color: var(--gray-500); margin-top: var(--space-xs);">Thanks for reaching out. We'll get back to you within 24 hours.</p>
+          </div>
+        </div>
+
+        <!-- Contact Info + FAQ -->
+        <div>
+          <!-- Quick Info -->
+          <div class="glass-card animate-on-scroll" style="margin-bottom: var(--space-lg);">
+            <h3 style="margin-bottom: var(--space-md);">Quick Links</h3>
+            <div style="display: flex; flex-direction: column; gap: var(--space-sm);">
+              <div style="display: flex; align-items: center; gap: var(--space-sm);">
+                <span style="font-size: 1.3rem;">📧</span>
+                <div>
+                  <strong style="display:block; font-size: 0.85rem;">Email</strong>
+                  <span style="font-size: 0.88rem; color: var(--gray-500);">hello@lumivera.com</span>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: var(--space-sm);">
+                <span style="font-size: 1.3rem;">📸</span>
+                <div>
+                  <strong style="display:block; font-size: 0.85rem;">Instagram</strong>
+                  <span style="font-size: 0.88rem; color: var(--gray-500);">@lumivera</span>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: var(--space-sm);">
+                <span style="font-size: 1.3rem;">🎵</span>
+                <div>
+                  <strong style="display:block; font-size: 0.85rem;">TikTok</strong>
+                  <span style="font-size: 0.88rem; color: var(--gray-500);">@lumivera</span>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: var(--space-sm);">
+                <span style="font-size: 1.3rem;">⏰</span>
+                <div>
+                  <strong style="display:block; font-size: 0.85rem;">Response Time</strong>
+                  <span style="font-size: 0.88rem; color: var(--gray-500);">Within 24 hours</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ -->
+          <div class="animate-on-scroll">
+            <h3 style="margin-bottom: var(--space-md);">Frequently Asked</h3>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Are Lumivera products safe for sensitive teen skin?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">Absolutely! All our products are dermatologist-tested, hypoallergenic, and free from harsh chemicals like parabens, sulfates, and synthetic fragrances. We specifically formulate for the unique needs of teenage skin.</div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>What order should I apply the products?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">Follow the 4-step routine: 1) Cleanser, 2) Serum, 3) Moisturizer, 4) Sunscreen (AM only). Always apply from thinnest to thickest consistency. Our skin quiz can also build a personalized routine for you!</div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Are the products vegan and cruelty-free?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">Yes, every single Lumivera product is 100% vegan and cruelty-free. We never test on animals and our ingredients are ethically sourced. Our packaging is also fully recyclable.</div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>How long before I see results?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">Most of our community notices clearer, softer skin within 1-2 weeks of consistent use. For more significant concerns like acne or uneven tone, give it 4-6 weeks for the best results. Consistency is key!</div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                <span>Do you ship internationally?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">We currently ship to the US, Canada, UK, Australia, and India. We're expanding to more countries soon! Sign up for our newsletter to be the first to know when we launch in your region.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo">LUMIVERA</a><p>Minimalist skincare crafted for teenage skin.</p></div>
+        <div class="footer-col"><h4>Shop</h4><a href="product-cleanser.html">Cleanser</a><a href="product-serum.html">Serum</a><a href="product-moisturizer.html">Moisturizer</a><a href="product-sunscreen.html">Sunscreen</a></div>
+        <div class="footer-col"><h4>Learn</h4><a href="quiz.html">Skin Quiz</a><a href="blog.html">Blog</a><a href="about.html">Our Story</a></div>
+        <div class="footer-col"><h4>Support</h4><a href="contact.html">Contact Us</a><a href="testimonials.html">Reviews</a><a href="#">FAQ</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Lumivera. All rights reserved.</span><div class="footer-social"><a href="#">📸</a><a href="#">🎵</a><a href="#">🐦</a></div></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      document.getElementById('contactForm').style.display = 'none';
+      document.getElementById('contactSuccess').style.display = 'block';
+    }
+  </script>
+</body>
+</html>

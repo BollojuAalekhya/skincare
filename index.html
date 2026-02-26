@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Lumivera — premium minimalist skincare designed for teenagers. Discover your perfect routine with our curated collection of cleansers, serums, sunscreens and moisturizers."
+    />
+    <title>Lumivera — Glow Naturally</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header" id="header">
+      <nav class="nav">
+        <a href="index.html" class="logo">LUMIVERA</a>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html" class="active">Home</a>
+          <a href="products.html">Products</a>
+          <a href="quiz.html">Skin Quiz</a>
+          <a href="about.html">About</a>
+          <a href="blog.html">Blog</a>
+          <a href="testimonials.html">Reviews</a>
+          <a href="contact.html">Contact</a>
+          <a href="quiz.html" class="btn btn-primary btn-sm nav-cta"
+            >Find My Routine</a
+          >
+        </div>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="floating-shape shape-1"></div>
+      <div class="floating-shape shape-2"></div>
+      <div class="floating-shape shape-3"></div>
+      <div class="container flex-between">
+        <div class="hero-content animate-on-scroll">
+          <span class="hero-badge">✨ Clean Beauty for Gen Z</span>
+          <h1>Discover Your <span>Natural Glow</span></h1>
+          <p>
+            Minimalist skincare that works with your skin, not against it.
+            Simple routines, real results — designed for teenage skin that
+            deserves the best.
+          </p>
+          <div class="hero-buttons">
+            <a href="products.html" class="btn btn-primary">Shop Collection</a>
+            <a href="quiz.html" class="btn btn-secondary">Take The Skin Quiz</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="images/serum.png"
+            alt="Lumivera Serum product"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="overline">Our Heroes</span>
+          <h2>The Essentials</h2>
+          <p>Four simple steps to your best skin. No fluff, just results.</p>
+        </div>
+        <div class="grid grid-4">
+          <a
+            href="product-cleanser.html"
+            class="product-card animate-on-scroll"
+          >
+            <span class="product-card-tag">Step 1</span>
+            <div class="product-card-image">
+              <img
+                src="images/cleanser.png"
+                alt="Lumivera Gentle Glow Cleanser"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-card-body">
+              <span class="product-card-category">Cleanse</span>
+              <h3>Gentle Glow Cleanser</h3>
+              <p>
+                Soft foam that melts away impurities without stripping your
+                skin.
+              </p>
+              <span class="product-card-price">$24</span>
+            </div>
+          </a>
+          <a href="product-serum.html" class="product-card animate-on-scroll">
+            <span class="product-card-tag">Step 2</span>
+            <div class="product-card-image">
+              <img
+                src="images/serum.png"
+                alt="Lumivera Radiance Serum"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-card-body">
+              <span class="product-card-category">Treat</span>
+              <h3>Radiance Serum</h3>
+              <p>
+                Lightweight niacinamide formula that evens tone and calms
+                breakouts.
+              </p>
+              <span class="product-card-price">$32</span>
+            </div>
+          </a>
+          <a
+            href="product-moisturizer.html"
+            class="product-card animate-on-scroll"
+          >
+            <span class="product-card-tag">Step 3</span>
+            <div class="product-card-image">
+              <img
+                src="images/moisturizer.png"
+                alt="Lumivera Cloud Cream Moisturizer"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-card-body">
+              <span class="product-card-category">Hydrate</span>
+              <h3>Cloud Cream</h3>
+              <p>
+                Whipped gel-cream that delivers 48h of weightless hydration.
+              </p>
+              <span class="product-card-price">$28</span>
+            </div>
+          </a>
+          <a
+            href="product-sunscreen.html"
+            class="product-card animate-on-scroll"
+          >
+            <span class="product-card-tag">Step 4</span>
+            <div class="product-card-image">
+              <img
+                src="images/sunscreen.png"
+                alt="Lumivera Aura Shield SPF 50"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-card-body">
+              <span class="product-card-category">Protect</span>
+              <h3>Aura Shield SPF 50</h3>
+              <p>
+                Invisible, zero-white-cast sunscreen that feels like nothing.
+              </p>
+              <span class="product-card-price">$26</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Story Teaser -->
+    <section class="section brand-story">
+      <div class="container">
+        <div class="brand-story-grid">
+          <div class="brand-story-content animate-on-scroll">
+            <span
+              class="text-uppercase"
+              style="
+                color: var(--lavender);
+                display: block;
+                margin-bottom: 0.5rem;
+              "
+              >Our Story</span
+            >
+            <h2>Born for the Glow Generation</h2>
+            <p>
+              Lumivera was created with one belief: teenage skin doesn't need
+              12-step routines. It needs smart, gentle formulas that let your
+              natural radiance shine through.
+            </p>
+            <p>
+              Every product is dermatologist-tested, cruelty-free, and
+              formulated without harsh chemicals. Just clean ingredients your
+              skin will love.
+            </p>
+            <div class="brand-values">
+              <div class="brand-value">
+                <div
+                  class="brand-value-icon"
+                  style="background: var(--lavender-light)"
+                >
+                  🌿
+                </div>
+                <h4>Clean</h4>
+              </div>
+              <div class="brand-value">
+                <div
+                  class="brand-value-icon"
+                  style="background: var(--blush-light)"
+                >
+                  🐰
+                </div>
+                <h4>Cruelty-Free</h4>
+              </div>
+              <div class="brand-value">
+                <div
+                  class="brand-value-icon"
+                  style="background: var(--sage-light)"
+                >
+                  🧪
+                </div>
+                <h4>Derm-Tested</h4>
+              </div>
+              <div class="brand-value">
+                <div
+                  class="brand-value-icon"
+                  style="background: var(--peach-light)"
+                >
+                  ♻️
+                </div>
+                <h4>Sustainable</h4>
+              </div>
+            </div>
+          </div>
+          <div class="brand-story-visual animate-on-scroll">
+            <img
+              src="images/cleanser.png"
+              alt="Lumivera products"
+              style="
+                border-radius: var(--radius-xl);
+                box-shadow: var(--shadow-lg);
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skin Quiz CTA -->
+    <section class="section quiz-banner">
+      <div class="container">
+        <div class="quiz-banner-content animate-on-scroll">
+          <div class="quiz-emoji">🪞</div>
+          <h2>Not Sure Where to Start?</h2>
+          <p>
+            Take our 60-second skin quiz and get a personalized routine built
+            just for your skin type.
+          </p>
+          <a href="quiz.html" class="btn btn-primary">Start The Quiz →</a>
+        </div>
+      </div>
+      <div class="floating-shape shape-1" style="opacity: 0.15"></div>
+      <div class="floating-shape shape-2" style="opacity: 0.12"></div>
+    </section>
+
+    <!-- Testimonials Preview -->
+    <section class="section testimonials-section">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="overline">Real Results</span>
+          <h2>What Our Community Says</h2>
+          <p>Join thousands of teens who've found their glow with Lumivera.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="testimonial-card animate-on-scroll">
+            <div class="testimonial-stars">★★★★★</div>
+            <p>
+              "The Cloud Cream is literally life-changing. My skin has never
+              been this soft and breakout-free!"
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">AK</div>
+              <div class="testimonial-author-info">
+                <h4>Anya K.</h4>
+                <span>Age 16 · Combo skin</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card animate-on-scroll">
+            <div class="testimonial-stars">★★★★★</div>
+            <p>
+              "I love that the sunscreen doesn't leave a white cast. I wear it
+              every single day, even under makeup."
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">RM</div>
+              <div class="testimonial-author-info">
+                <h4>Ria M.</h4>
+                <span>Age 17 · Oily skin</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card animate-on-scroll">
+            <div class="testimonial-stars">★★★★★</div>
+            <p>
+              "Finally a brand that gets it. Simple, pretty, and actually works.
+              The serum cleared my acne in two weeks!"
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">JP</div>
+              <div class="testimonial-author-info">
+                <h4>Jia P.</h4>
+                <span>Age 15 · Acne-prone</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center" style="margin-top: var(--space-lg)">
+          <a href="testimonials.html" class="btn btn-secondary"
+            >Read All Reviews →</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="logo">LUMIVERA</a>
+            <p>
+              Minimalist skincare crafted for teenage skin. Simple routines,
+              real glow.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Shop</h4>
+            <a href="product-cleanser.html">Cleanser</a>
+            <a href="product-serum.html">Serum</a>
+            <a href="product-moisturizer.html">Moisturizer</a>
+            <a href="product-sunscreen.html">Sunscreen</a>
+          </div>
+          <div class="footer-col">
+            <h4>Learn</h4>
+            <a href="quiz.html">Skin Quiz</a>
+            <a href="blog.html">Blog</a>
+            <a href="about.html">Our Story</a>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <a href="contact.html">Contact Us</a>
+            <a href="testimonials.html">Reviews</a>
+            <a href="#">FAQ</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Lumivera. All rights reserved.</span>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="TikTok">🎵</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

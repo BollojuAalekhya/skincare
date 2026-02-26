@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Take the Lumivera Skin Quiz — answer 5 quick questions and get a personalized skincare routine tailored to your teenage skin type and concerns.">
+  <title>Skin Quiz — Lumivera</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">LUMIVERA</a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="quiz.html" class="active">Skin Quiz</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="testimonials.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+        <a href="quiz.html" class="btn btn-primary btn-sm nav-cta">Find My Routine</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </nav>
+  </header>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="floating-shape shape-1" style="opacity:0.15"></div>
+    <div class="floating-shape shape-2" style="opacity:0.12"></div>
+    <div class="container">
+      <span class="text-uppercase" style="color: var(--lavender); display:block; margin-bottom: 0.5rem;">Personalized For You</span>
+      <h1>Find Your Perfect Routine</h1>
+      <p>Answer 5 quick questions and we'll build a skincare routine matched to your skin.</p>
+    </div>
+  </section>
+
+  <!-- Quiz -->
+  <section class="section">
+    <div class="container">
+      <div class="quiz-container glass-card" id="quizContainer">
+
+        <!-- Progress -->
+        <div class="quiz-progress">
+          <div class="quiz-progress-bar active"></div>
+          <div class="quiz-progress-bar"></div>
+          <div class="quiz-progress-bar"></div>
+          <div class="quiz-progress-bar"></div>
+          <div class="quiz-progress-bar"></div>
+        </div>
+
+        <!-- Step 1: Skin Type -->
+        <div class="quiz-step active" data-question="skinType">
+          <h2>What's your skin type?</h2>
+          <p>Pick the one that sounds most like you.</p>
+          <div class="quiz-options">
+            <div class="quiz-option" data-value="oily">
+              <span class="quiz-option-emoji">💦</span>
+              <div class="quiz-option-text">
+                <h4>Oily</h4>
+                <p>My face gets shiny by midday, especially my T-zone.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="dry">
+              <span class="quiz-option-emoji">🏜️</span>
+              <div class="quiz-option-text">
+                <h4>Dry</h4>
+                <p>My skin feels tight, flaky, or rough — especially after washing.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="combo">
+              <span class="quiz-option-emoji">⚖️</span>
+              <div class="quiz-option-text">
+                <h4>Combination</h4>
+                <p>Oily in some spots, dry in others — it can't decide!</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="sensitive">
+              <span class="quiz-option-emoji">🌸</span>
+              <div class="quiz-option-text">
+                <h4>Sensitive</h4>
+                <p>My skin reacts easily — redness, stinging, or irritation.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="normal">
+              <span class="quiz-option-emoji">✨</span>
+              <div class="quiz-option-text">
+                <h4>Normal</h4>
+                <p>Pretty balanced, no major issues. Lucky me!</p>
+              </div>
+            </div>
+          </div>
+          <div class="quiz-nav">
+            <div></div>
+            <button class="btn btn-primary quiz-next">Next →</button>
+          </div>
+        </div>
+
+        <!-- Step 2: Main Concern -->
+        <div class="quiz-step" data-question="concern">
+          <h2>What's your #1 skin concern?</h2>
+          <p>We'll prioritize this in your routine.</p>
+          <div class="quiz-options">
+            <div class="quiz-option" data-value="acne">
+              <span class="quiz-option-emoji">🔴</span>
+              <div class="quiz-option-text">
+                <h4>Acne & Breakouts</h4>
+                <p>Pimples, blackheads, or whiteheads that keep coming back.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="dullness">
+              <span class="quiz-option-emoji">😴</span>
+              <div class="quiz-option-text">
+                <h4>Dullness</h4>
+                <p>My skin looks tired and lacks that healthy glow.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="texture">
+              <span class="quiz-option-emoji">🫧</span>
+              <div class="quiz-option-text">
+                <h4>Uneven Texture</h4>
+                <p>Rough patches, bumpy skin, or visible pores.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="redness">
+              <span class="quiz-option-emoji">🌡️</span>
+              <div class="quiz-option-text">
+                <h4>Redness & Irritation</h4>
+                <p>Flushing, sensitivity, or patches of redness.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="glow">
+              <span class="quiz-option-emoji">🌟</span>
+              <div class="quiz-option-text">
+                <h4>Just Want to Glow</h4>
+                <p>No major concerns — I just want healthy, radiant skin!</p>
+              </div>
+            </div>
+          </div>
+          <div class="quiz-nav">
+            <button class="btn btn-secondary quiz-prev">← Back</button>
+            <button class="btn btn-primary quiz-next">Next →</button>
+          </div>
+        </div>
+
+        <!-- Step 3: Current Routine -->
+        <div class="quiz-step" data-question="routine">
+          <h2>How much time do you spend on skincare?</h2>
+          <p>Be honest — there's no wrong answer!</p>
+          <div class="quiz-options">
+            <div class="quiz-option" data-value="none">
+              <span class="quiz-option-emoji">🙈</span>
+              <div class="quiz-option-text">
+                <h4>Basically Nothing</h4>
+                <p>I splash water on my face and call it a day.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="minimal">
+              <span class="quiz-option-emoji">🧼</span>
+              <div class="quiz-option-text">
+                <h4>Quick & Simple</h4>
+                <p>Cleanser and maybe moisturizer — 2 minutes max.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="moderate">
+              <span class="quiz-option-emoji">💆</span>
+              <div class="quiz-option-text">
+                <h4>A Few Steps</h4>
+                <p>I've got a small routine going — about 5 minutes.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="full">
+              <span class="quiz-option-emoji">👑</span>
+              <div class="quiz-option-text">
+                <h4>Full Skincare Girlie</h4>
+                <p>Multi-step routine, masks, the works — I love it.</p>
+              </div>
+            </div>
+          </div>
+          <div class="quiz-nav">
+            <button class="btn btn-secondary quiz-prev">← Back</button>
+            <button class="btn btn-primary quiz-next">Next →</button>
+          </div>
+        </div>
+
+        <!-- Step 4: Age Range -->
+        <div class="quiz-step" data-question="age">
+          <h2>How old are you?</h2>
+          <p>This helps us tailor ingredient strengths for your skin.</p>
+          <div class="quiz-options">
+            <div class="quiz-option" data-value="13-14">
+              <span class="quiz-option-emoji">🌱</span>
+              <div class="quiz-option-text">
+                <h4>13–14</h4>
+                <p>Just starting my skincare journey.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="15-16">
+              <span class="quiz-option-emoji">🌿</span>
+              <div class="quiz-option-text">
+                <h4>15–16</h4>
+                <p>Dealing with hormonal changes and figuring things out.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="17-18">
+              <span class="quiz-option-emoji">🌳</span>
+              <div class="quiz-option-text">
+                <h4>17–18</h4>
+                <p>Ready for a more intentional skincare routine.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="19+">
+              <span class="quiz-option-emoji">🌻</span>
+              <div class="quiz-option-text">
+                <h4>19+</h4>
+                <p>Young adult skin, looking for clean and effective products.</p>
+              </div>
+            </div>
+          </div>
+          <div class="quiz-nav">
+            <button class="btn btn-secondary quiz-prev">← Back</button>
+            <button class="btn btn-primary quiz-next">Next →</button>
+          </div>
+        </div>
+
+        <!-- Step 5: Sensitivity -->
+        <div class="quiz-step" data-question="sensitivity">
+          <h2>How does your skin react to new products?</h2>
+          <p>This helps us pick the gentlest formulas for you.</p>
+          <div class="quiz-options">
+            <div class="quiz-option" data-value="tough">
+              <span class="quiz-option-emoji">💪</span>
+              <div class="quiz-option-text">
+                <h4>Tough Cookie</h4>
+                <p>I can try anything — my skin handles it all.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="sometimes">
+              <span class="quiz-option-emoji">🤔</span>
+              <div class="quiz-option-text">
+                <h4>Hit or Miss</h4>
+                <p>Some products work, others make me break out.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="reactive">
+              <span class="quiz-option-emoji">⚠️</span>
+              <div class="quiz-option-text">
+                <h4>Pretty Reactive</h4>
+                <p>My skin gets red, itchy, or irritated easily.</p>
+              </div>
+            </div>
+            <div class="quiz-option" data-value="unsure">
+              <span class="quiz-option-emoji">🤷</span>
+              <div class="quiz-option-text">
+                <h4>Not Sure</h4>
+                <p>I haven't tried enough products to know yet.</p>
+              </div>
+            </div>
+          </div>
+          <div class="quiz-nav">
+            <button class="btn btn-secondary quiz-prev">← Back</button>
+            <button class="btn btn-primary quiz-submit">See My Results ✨</button>
+          </div>
+        </div>
+
+        <!-- Results (injected by JS) -->
+        <div class="quiz-result" id="quizResult"></div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo">LUMIVERA</a><p>Minimalist skincare crafted for teenage skin.</p></div>
+        <div class="footer-col"><h4>Shop</h4><a href="product-cleanser.html">Cleanser</a><a href="product-serum.html">Serum</a><a href="product-moisturizer.html">Moisturizer</a><a href="product-sunscreen.html">Sunscreen</a></div>
+        <div class="footer-col"><h4>Learn</h4><a href="quiz.html">Skin Quiz</a><a href="blog.html">Blog</a><a href="about.html">Our Story</a></div>
+        <div class="footer-col"><h4>Support</h4><a href="contact.html">Contact Us</a><a href="testimonials.html">Reviews</a><a href="#">FAQ</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Lumivera. All rights reserved.</span><div class="footer-social"><a href="#">📸</a><a href="#">🎵</a><a href="#">🐦</a></div></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lumivera Blog — skincare tips, ingredient guides, and routine advice for teenagers. Learn how to build the perfect skincare routine for your skin type.">
+  <title>Skincare Tips Blog — Lumivera</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">LUMIVERA</a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="quiz.html">Skin Quiz</a>
+        <a href="about.html">About</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="testimonials.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+        <a href="quiz.html" class="btn btn-primary btn-sm nav-cta">Find My Routine</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </nav>
+  </header>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="floating-shape shape-1" style="opacity:0.15"></div>
+    <div class="floating-shape shape-2" style="opacity:0.12"></div>
+    <div class="container">
+      <span class="text-uppercase" style="color: var(--lavender); display:block; margin-bottom: 0.5rem;">The Glow Diaries</span>
+      <h1>Skincare Tips & Guides</h1>
+      <p>Expert-backed advice, ingredient breakdowns, and routines made for teen skin.</p>
+    </div>
+  </section>
+
+  <!-- Blog Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="category-pills" style="margin-bottom: var(--space-xl);">
+        <button class="pill active">All</button>
+        <button class="pill">Routines</button>
+        <button class="pill">Ingredients</button>
+        <button class="pill">Teen Skin</button>
+        <button class="pill">Sun Protection</button>
+      </div>
+
+      <div class="grid grid-3">
+        <!-- Blog Post 1 -->
+        <div class="blog-card animate-on-scroll">
+          <div class="blog-card-image" style="background: var(--gradient-hero); display: flex; align-items: center; justify-content: center;">
+            <img src="images/cleanser.png" alt="Morning routine guide" style="width: 60%; object-fit: contain;">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-category">Routines</span>
+            <h3>The Perfect 4-Step Morning Routine for Teens</h3>
+            <p>No, you don't need 12 products. Here's exactly what your morning skincare should look like — in under 5 minutes.</p>
+            <div class="blog-card-meta">
+              <span>📅 Feb 15, 2026</span>
+              <span>·</span>
+              <span>4 min read</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blog Post 2 -->
+        <div class="blog-card animate-on-scroll">
+          <div class="blog-card-image" style="background: var(--gradient-sage); display: flex; align-items: center; justify-content: center;">
+            <img src="images/serum.png" alt="Niacinamide guide" style="width: 60%; object-fit: contain;">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-category">Ingredients</span>
+            <h3>Niacinamide 101: Why Your Skin Will Thank You</h3>
+            <p>The ingredient dermatologists can't stop talking about. Learn how niacinamide fights acne, redness, and uneven skin tone.</p>
+            <div class="blog-card-meta">
+              <span>📅 Feb 8, 2026</span>
+              <span>·</span>
+              <span>5 min read</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blog Post 3 -->
+        <div class="blog-card animate-on-scroll">
+          <div class="blog-card-image" style="background: var(--lavender-light); display: flex; align-items: center; justify-content: center;">
+            <img src="images/sunscreen.png" alt="Sunscreen myths" style="width: 60%; object-fit: contain;">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-category">Sun Protection</span>
+            <h3>5 Sunscreen Myths Teens Actually Believe</h3>
+            <p>"I don't need sunscreen if it's cloudy." False. Let's bust the most common SPF misconceptions once and for all.</p>
+            <div class="blog-card-meta">
+              <span>📅 Jan 28, 2026</span>
+              <span>·</span>
+              <span>3 min read</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blog Post 4 -->
+        <div class="blog-card animate-on-scroll">
+          <div class="blog-card-image" style="background: var(--blush-light); display: flex; align-items: center; justify-content: center;">
+            <img src="images/moisturizer.png" alt="Acne guide for teens" style="width: 60%; object-fit: contain;">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-category">Teen Skin</span>
+            <h3>Dealing with Acne? Here's What Actually Works</h3>
+            <p>Forget the TikTok hacks. A dermatologist explains the only 3 things that genuinely help clear teenage acne.</p>
+            <div class="blog-card-meta">
+              <span>📅 Jan 20, 2026</span>
+              <span>·</span>
+              <span>6 min read</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blog Post 5 -->
+        <div class="blog-card animate-on-scroll">
+          <div class="blog-card-image" style="background: var(--peach-light); display: flex; align-items: center; justify-content: center;">
+            <img src="images/serum.png" alt="Hyaluronic acid guide" style="width: 60%; object-fit: contain;">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-category">Ingredients</span>
+            <h3>Hyaluronic Acid: The Hydration Hero Explained</h3>
+            <p>What it is, how it works, and why every skin type — yes, even oily skin — needs it in their routine.</p>
+            <div class="blog-card-meta">
+              <span>📅 Jan 12, 2026</span>
+              <span>·</span>
+              <span>4 min read</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blog Post 6 -->
+        <div class="blog-card animate-on-scroll">
+          <div class="blog-card-image" style="background: var(--sage-light); display: flex; align-items: center; justify-content: center;">
+            <img src="images/cleanser.png" alt="Evening routine" style="width: 60%; object-fit: contain;">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-category">Routines</span>
+            <h3>Your Night Routine: Clean, Treat, Sleep, Glow</h3>
+            <p>How to wind down your skin at the end of the day so you wake up looking refreshed and radiant.</p>
+            <div class="blog-card-meta">
+              <span>📅 Jan 5, 2026</span>
+              <span>·</span>
+              <span>4 min read</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo">LUMIVERA</a><p>Minimalist skincare crafted for teenage skin.</p></div>
+        <div class="footer-col"><h4>Shop</h4><a href="product-cleanser.html">Cleanser</a><a href="product-serum.html">Serum</a><a href="product-moisturizer.html">Moisturizer</a><a href="product-sunscreen.html">Sunscreen</a></div>
+        <div class="footer-col"><h4>Learn</h4><a href="quiz.html">Skin Quiz</a><a href="blog.html">Blog</a><a href="about.html">Our Story</a></div>
+        <div class="footer-col"><h4>Support</h4><a href="contact.html">Contact Us</a><a href="testimonials.html">Reviews</a><a href="#">FAQ</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Lumivera. All rights reserved.</span><div class="footer-social"><a href="#">📸</a><a href="#">🎵</a><a href="#">🐦</a></div></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

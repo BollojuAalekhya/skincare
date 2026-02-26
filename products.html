@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop Lumivera's curated collection of minimalist skincare essentials — cleanser, serum, moisturizer, and sunscreen designed for teenage skin.">
+  <title>Shop All Products — Lumivera</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">LUMIVERA</a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="quiz.html">Skin Quiz</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="testimonials.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+        <a href="quiz.html" class="btn btn-primary btn-sm nav-cta">Find My Routine</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="floating-shape shape-1" style="opacity:0.15"></div>
+    <div class="floating-shape shape-2" style="opacity:0.12"></div>
+    <div class="container">
+      <span class="text-uppercase" style="color: var(--lavender); display:block; margin-bottom: 0.5rem;">The Collection</span>
+      <h1>Our Products</h1>
+      <p>Four essentials. One effortless routine. Zero compromise.</p>
+    </div>
+  </section>
+
+  <!-- Product Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="category-pills">
+        <button class="pill active" data-category="all">All</button>
+        <button class="pill" data-category="cleanse">Cleanse</button>
+        <button class="pill" data-category="treat">Treat</button>
+        <button class="pill" data-category="hydrate">Hydrate</button>
+        <button class="pill" data-category="protect">Protect</button>
+      </div>
+
+      <div class="grid grid-4">
+        <a href="product-cleanser.html" class="product-card animate-on-scroll" data-category="cleanse">
+          <span class="product-card-tag">Bestseller</span>
+          <div class="product-card-image">
+            <img src="images/cleanser.png" alt="Gentle Glow Cleanser" loading="lazy">
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Cleanse</span>
+            <h3>Gentle Glow Cleanser</h3>
+            <p>Soft foam that melts away impurities without stripping your skin.</p>
+            <span class="product-card-price">$24</span>
+          </div>
+        </a>
+
+        <a href="product-serum.html" class="product-card animate-on-scroll" data-category="treat">
+          <span class="product-card-tag">Fan Favourite</span>
+          <div class="product-card-image">
+            <img src="images/serum.png" alt="Radiance Serum" loading="lazy">
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Treat</span>
+            <h3>Radiance Serum</h3>
+            <p>Lightweight niacinamide formula that evens tone and calms breakouts.</p>
+            <span class="product-card-price">$32</span>
+          </div>
+        </a>
+
+        <a href="product-moisturizer.html" class="product-card animate-on-scroll" data-category="hydrate">
+          <span class="product-card-tag">New</span>
+          <div class="product-card-image">
+            <img src="images/moisturizer.png" alt="Cloud Cream Moisturizer" loading="lazy">
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Hydrate</span>
+            <h3>Cloud Cream</h3>
+            <p>Whipped gel-cream that delivers 48h of weightless hydration.</p>
+            <span class="product-card-price">$28</span>
+          </div>
+        </a>
+
+        <a href="product-sunscreen.html" class="product-card animate-on-scroll" data-category="protect">
+          <span class="product-card-tag">Essential</span>
+          <div class="product-card-image">
+            <img src="images/sunscreen.png" alt="Aura Shield SPF 50" loading="lazy">
+          </div>
+          <div class="product-card-body">
+            <span class="product-card-category">Protect</span>
+            <h3>Aura Shield SPF 50</h3>
+            <p>Invisible, zero-white-cast sunscreen that feels like nothing.</p>
+            <span class="product-card-price">$26</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quiz CTA -->
+  <section class="section quiz-banner">
+    <div class="container">
+      <div class="quiz-banner-content animate-on-scroll">
+        <div class="quiz-emoji">🧴</div>
+        <h2>Need Help Choosing?</h2>
+        <p>Take our quick skin quiz and get a routine tailored to your skin type.</p>
+        <a href="quiz.html" class="btn btn-primary">Start The Quiz →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">LUMIVERA</a>
+          <p>Minimalist skincare crafted for teenage skin. Simple routines, real glow.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <a href="product-cleanser.html">Cleanser</a>
+          <a href="product-serum.html">Serum</a>
+          <a href="product-moisturizer.html">Moisturizer</a>
+          <a href="product-sunscreen.html">Sunscreen</a>
+        </div>
+        <div class="footer-col">
+          <h4>Learn</h4>
+          <a href="quiz.html">Skin Quiz</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">Our Story</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="contact.html">Contact Us</a>
+          <a href="testimonials.html">Reviews</a>
+          <a href="#">FAQ</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Lumivera. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="TikTok">🎵</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
